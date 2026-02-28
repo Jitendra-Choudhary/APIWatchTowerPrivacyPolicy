@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>API Watchtower Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4f7fb;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #d9e2ef;
+        --accent: #1d4ed8;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 860px;
+        margin: 32px auto;
+        padding: 0 16px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 24px;
+      }
+      h1, h2 {
+        margin: 0 0 12px;
+      }
+      h1 {
+        font-size: 30px;
+      }
+      h2 {
+        margin-top: 28px;
+        font-size: 20px;
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      ul {
+        margin: 0 0 12px 20px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+      }
+      code {
+        background: #eef2ff;
+        border: 1px solid #dbe3ff;
+        border-radius: 6px;
+        padding: 1px 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <article class="card">
+        <h1>API Watchtower Privacy Policy</h1>
+        <p class="muted">Last updated: February 28, 2026</p>
+
+        <p>
+          API Watchtower is a Chrome extension for developers and testers that captures API request metadata during
+          user-initiated recording sessions and generates a local HTML report.
+        </p>
+
+        <h2>What Data We Handle</h2>
+        <p>During a recording session, the extension may process:</p>
+        <ul>
+          <li>Request metadata: request URL, method, type, status code, network error text, and timestamps.</li>
+          <li>Performance data: request duration and endpoint-level aggregates.</li>
+          <li>Page attribution data: tab/frame/page URL context used for grouping calls by page.</li>
+          <li>User settings: base URL filters, auto-download preference, and error-payload capture preference.</li>
+          <li>
+            Optional error payload data: capped request payload snapshots for HTTP 4xx/5xx calls only, when enabled by
+            the user.
+          </li>
+        </ul>
+
+        <h2>How We Use Data</h2>
+        <p>Data is used only to provide the extension's core purpose:</p>
+        <ul>
+          <li>API debugging and diagnostics during UI workflow testing.</li>
+          <li>Session analytics and report generation (latency, errors, endpoint health, and page grouping).</li>
+        </ul>
+
+        <h2>Storage and Data Sharing</h2>
+        <ul>
+          <li>Data is stored locally in Chrome extension storage on the user's device.</li>
+          <li>Reports are generated locally and saved to the user's Downloads folder.</li>
+          <li>The extension does not sell user data.</li>
+          <li>The extension does not transfer user data to third parties for advertising or profiling.</li>
+          <li>No remote backend is required for core extension functionality.</li>
+        </ul>
+
+        <h2>User Controls</h2>
+        <ul>
+          <li>Recording starts only when the user clicks <code>Start Tracking</code>.</li>
+          <li>Recording stops when the user clicks <code>Stop Tracking</code>.</li>
+          <li>Users can clear session data from the extension UI.</li>
+          <li>Users can configure base URL filters to narrow capture scope.</li>
+          <li>Users can enable or disable error request payload capture.</li>
+        </ul>
+
+        <h2>Data Retention</h2>
+        <p>
+          Session records are retained locally until cleared by the user or replaced by subsequent extension session
+          data.
+        </p>
+
+        <h2>Children's Privacy</h2>
+        <p>API Watchtower is intended for developer/testing workflows and is not directed to children.</p>
+
+        <h2>Policy Updates</h2>
+        <p>
+          This policy may be updated when extension behavior changes. The updated policy will be published at the same
+          URL with a revised "Last updated" date.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          For privacy questions, contact:
+          <strong>REPLACE_WITH_CONTACT_EMAIL</strong>
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
